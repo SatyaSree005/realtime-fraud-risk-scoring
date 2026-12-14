@@ -1,0 +1,24 @@
+# Pinned set, installed and tested together on Python 3.12 (Windows, CPU-only).
+
+# API
+fastapi==0.168.0
+uvicorn[standard]==0.56.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+
+# Persistence
+sqlalchemy[asyncio]==2.1.10
+aiosqlite==0.22.1
+
+# ML
+xgboost==3.4.1
+shap==0.54.1
+scikit-learn==1.10.0
+numpy==2.5.5
+pandas==2.3.3
+joblib==1.6.0
+
+# Testing
+pytest==9.2.0
+pytest-asyncio==1.5.0
+httpx==0.29.0

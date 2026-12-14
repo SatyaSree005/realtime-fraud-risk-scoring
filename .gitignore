@@ -1,0 +1,16 @@
+# Kaggle data, and the sample derived from it. Recreate the sample with scripts/train.py.
+/data/
+/artifacts/test_payloads.json
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# SQLite databases and their write-ahead log files
+*.db
+*.db-wal
+*.db-shm
+
+# Local settings and secrets
+.env
