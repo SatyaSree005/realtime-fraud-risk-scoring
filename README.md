@@ -47,7 +47,7 @@ Requires Python 3.12. Tested on Windows 11.
 Clone the repository, then run every command from its root folder:
 
 ```
-git clone https://github.com/<your-username>/realtime-fraud-risk-scoring.git
+git clone https://github.com/SatyaSree005/realtime-fraud-risk-scoring.git
 cd realtime-fraud-risk-scoring
 ```
 
